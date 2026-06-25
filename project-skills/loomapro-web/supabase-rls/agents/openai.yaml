@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supabase RLS"
+  short_description: "RLS policy patterns and auth.uid conventions"
+  default_prompt: "Use $supabase-rls to draft RLS policies for a Supabase table."

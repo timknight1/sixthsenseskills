@@ -1,0 +1,4 @@
+interface:
+  display_name: "Next.js Dev"
+  short_description: "App Router best practices"
+  default_prompt: "Use $nextjs-dev to apply Next.js App Router best practices."

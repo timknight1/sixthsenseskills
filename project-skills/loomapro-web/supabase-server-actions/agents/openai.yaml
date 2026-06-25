@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supabase Server Actions"
+  short_description: "Server-first mutation pattern"
+  default_prompt: "Use $supabase-server-actions to apply the server action + Supabase RLS mutation pattern."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Material SVG Icons"
+  short_description: "Use the centralized icon registry + Icon wrapper."
+  default_prompt: "Use $material-svg-icons to add or update icons with our centralized icon system."
